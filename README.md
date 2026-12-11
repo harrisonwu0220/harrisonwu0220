@@ -33,7 +33,7 @@
 - 可以在正式資料庫內直接做 Turnkey 自行檢測：日記帳決定發票是測試還是正式，並有精靈一鍵建立測試環境。
 - 能產生 A4 與 57mm 感熱紙電子發票證明聯，內含 Code39 條碼與雙 QR Code。
 
-**工程實踐**：79 項自動化測試；推送到發布分支時，GitHub Actions 會依 CHANGELOG 自動建立版本與 Release；另外寫了 Turnkey 安裝手冊和客戶端自行檢測 SOP，壓力測試做到 1000 張發票。
+**工程實踐**：79 項自動化測試；推送到發布分支時，GitHub Actions 會依 CHANGELOG 自動建立版本與 Release；另外寫了 Turnkey 安裝手冊和客戶端自行檢測 SOP。
 
 `Python` `Odoo 20` `PostgreSQL` `XML (MIG 4.1)` `GitHub Actions`
 
