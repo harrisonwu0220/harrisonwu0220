@@ -47,11 +47,12 @@ flowchart LR
 
 ---
 
-## 2. 人臉辨識考勤門禁閘道
+## 2. QVR Face × Odoo 考勤門禁 API Gateway
 
 **員工走到門口刷臉，同時開門並在 Odoo 完成打卡。**
 
-- QNAP QVR Face Insight 認出員工後，閘道一次做兩件事：
+- 人臉辨識由 QNAP QVR Face Insight 負責；我開發的是串接 QVR Face、監視器與 Odoo 的 API Gateway。
+- QVR Face 認出員工時會通知閘道，閘道一次做兩件事：
   - 觸發 VIVOTEK 攝影機的數位輸出，經 SOYAL 門禁控制器打開陽極鎖
   - 透過 Odoo JSON-2 API 寫入員工考勤
 - 有防止重複打卡的機制：同一個人短時間內被連續辨識，只算一次；上下班打卡之間也設有最短間隔。
@@ -152,6 +153,8 @@ flowchart LR
 
 `Python` `colour-science` `Shapely` `Matplotlib` `Tkinter`
 
+![Color Space View：DCI-P3 對 BT.709、BT.2020、Adobe RGB 的覆蓋率](images/color-space-view.png)
+
 ---
 
 ## 9. ChangeFileName：拍攝檔批次更名與檔號檢查工具
@@ -167,6 +170,8 @@ flowchart LR
 - 持續迭代到 v1.2，並封裝成 Windows 執行檔。
 
 `Python` `Tkinter` `PyInstaller`
+
+![ChangeFileName：改名前後預覽與重複、缺漏檔號清單](images/changefilename.png)
 
 ---
 
