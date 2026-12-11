@@ -6,7 +6,7 @@
 
 📧 harrisonwu0220@icloud.com
 
-> 以下第 1–7 項是工作上的專案，原始碼屬於公司、沒有公開；面試時可以現場展示運作畫面與架構。
+> 以下第 1–9 項與第 11 項是工作上的專案，原始碼屬於公司、沒有公開；面試時可以現場展示運作畫面與架構。
 
 ---
 
@@ -177,12 +177,44 @@ flowchart LR
 
 ## 10. Sway Light 互動燈具（盛群盃參賽作品）
 
-**我負責燈具的 ARM MCU 韌體與 PCB 設計。**
+**兼具照明、氣氛燈與藍牙音響的燈具：可以用觸控滑條或手機 App 切換模式，音樂模式會用 FFT 把音訊轉成頻譜，顯示在 LED 上。我負責 ARM MCU 韌體、電路設計與 PCB Layout。**
 
-- 以 C 語言開發盛群 HT32F52352 韌體，並實作多手勢觸控滑條。
-- 用 EasyEDA 繪製 PCB Layout，並送 JLCPCB 打樣。
+![Sway Light 成品與 App 控制](images/swaylight-app.jpg)
 
-`C` `ARM Cortex-M0+` `PCB Layout` → [sway-light-ht32f52352](https://github.com/Sway-Light/sway-light-ht32f52352)
+- 主控板以盛群 HT32F52352（ARM Cortex-M0+）為核心，整合藍牙音訊模組、雙聲道功放、WS2812B LED 燈條與 Wi-Fi 模組。
+- 用 PDMA 搭配 SPI 模擬 WS2812B 需要的時序訊號，驅動 320 顆 RGB LED。
+- 半圓形 16 鍵觸控滑條：單指左右滑動調亮度，雙指縮放調整 LED 顯示範圍。
+- 用 EasyEDA 繪製電路圖與 PCB，並送 JLCPCB 打樣。
+
+**主控板電路圖**
+
+![Sway Light 主控板電路圖](images/swaylight-mcu-sch.png)
+
+| 主控板 PCB | 觸控滑條 PCB |
+|---|---|
+| ![Sway Light 主控板 PCB](images/swaylight-mcu-pcb.png) | ![Sway Light 觸控滑條 PCB](images/swaylight-touchkey-pcb.png) |
+
+| 觸控手勢操作 | 成品 |
+|---|---|
+| ![觸控滑條手勢操作](images/swaylight-touch-gesture.jpg) | ![Sway Light 成品](images/swaylight-lamp.jpg) |
+
+`C` `ARM Cortex-M0+` `PDMA／SPI` `FFT` `EasyEDA` `PCB Layout` → [sway-light-ht32f52352](https://github.com/Sway-Light/sway-light-ht32f52352)
+
+---
+
+## 11. 影像工程實務：螢幕校色與鏡頭檢測
+
+**以專業工具確保拍攝現場與後製的色彩一致。**
+
+- 以 Calman、Light Illusion ColourSpace 搭配 K10-A、CR-250 等校色器，為高階監看螢幕校色。
+- 以 Imatest 拍攝 eSFR ISO、Dynamic Range 等測試圖表，檢測鏡頭的銳利度、雜訊、色調與動態範圍。
+- 依案件需求支援拍攝現場技術組，擔任攝影助理與 DIT。
+
+| 螢幕校色（Calman） | 鏡頭檢測（Imatest） |
+|---|---|
+| ![以 Calman 為監看螢幕校色](images/calibration.jpg) | ![以 Imatest 測試圖表檢測鏡頭](images/lens-test.jpg) |
+
+`Calman` `ColourSpace` `Imatest` `DIT`
 
 ---
 
