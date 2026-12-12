@@ -7,6 +7,8 @@
 📧 harrisonwu0220@icloud.com
 
 > 以下第 1–9 項與第 11 項是工作上的專案，原始碼屬於公司、沒有公開。
+>
+> 我從 2026 年 7–8 月開始與 AI（Claude）協作開發；第 8–11 項是在那之前完成的，全部手動開發。
 
 ---
 
@@ -16,7 +18,8 @@
 |---|---|
 | ERP 與系統整合 | Odoo 20（模組開發、JSON-2 API、Webhook）、財政部電子發票 Turnkey（MIG 4.1）、QNAP QVR、VIVOTEK、SOYAL |
 | 部署與維運 | Docker／Docker Compose、PostgreSQL（pgvector）、Cloudflare Tunnel／Access、CUPS／IPP、QNAP NAS |
-| 程式語言 | Python、PowerShell、C/C++、C#、SQL |
+| 網路 | VLAN 分隔內部與訪客網路、QNAP 網管交換器、UniFi U7 Pro XG、QNAP QVPN 遠端存取 |
+| 程式語言 | Python、PowerShell、C/C++、SQL |
 | 開發流程 | Git／GitHub、GitHub Actions、pytest、技術文件與 SOP 撰寫 |
 | AI | MCP Server 開發、Claude（Skills、Plugins）、Ollama 地端 LLM |
 | 色彩與影像 | colour-science、Calman、ColourSpace、DaVinci Resolve、Assimilate Live FX |
