@@ -17,7 +17,7 @@
 | 類別 | 項目 |
 |---|---|
 | ERP 與系統整合 | Odoo 20（模組開發、JSON-2 API、Webhook）、財政部電子發票 Turnkey（MIG 4.1）、QNAP QVR、VIVOTEK、SOYAL |
-| 部署與維運 | Docker／Docker Compose、PostgreSQL（pgvector）、Cloudflare Tunnel／Access、CUPS／IPP、QNAP NAS |
+| 部署與維運 | Docker／Docker Compose、Linux（SSH、常用指令與基礎維護）、PostgreSQL（pgvector）、Cloudflare Tunnel／Access、CUPS／IPP、QNAP NAS |
 | 網路 | VLAN 分隔內部與訪客網路、QNAP 網管交換器、UniFi U7 Pro XG、QNAP QVPN 遠端存取 |
 | 程式語言 | Python、PowerShell、C/C++、SQL |
 | 開發流程 | Git／GitHub、GitHub Actions、pytest、技術文件與 SOP 撰寫 |
