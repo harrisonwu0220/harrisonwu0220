@@ -16,12 +16,12 @@
 
 | 類別 | 項目 |
 |---|---|
-| ERP 與系統整合 | Odoo 20（模組開發、JSON-2 API、Webhook）、財政部電子發票 Turnkey（MIG 4.1）、QNAP QVR、VIVOTEK、SOYAL |
+| ERP 與系統整合 | Odoo 20（模組開發、API 串接、Webhook）、財政部電子發票 Turnkey（MIG 4.1）、QNAP QVR、VIVOTEK、SOYAL |
 | 部署與維運 | Docker／Docker Compose、Linux（SSH、常用指令與基礎維護）、PostgreSQL（pgvector）、Cloudflare Tunnel／Access、CUPS／IPP、QNAP NAS |
 | 網路 | VLAN 分隔內部與訪客網路、QNAP 網管交換器、UniFi U7 Pro XG、QNAP QVPN 遠端存取 |
 | 程式語言 | Python、PowerShell、C/C++、SQL |
 | 開發流程 | Git／GitHub、GitHub Actions、pytest、技術文件與 SOP 撰寫 |
-| AI | MCP Server 開發、Claude（Skills、Plugins）、Ollama 地端 LLM |
+| AI | MCP Server 開發（串接 REST API）、Claude（Skills、Plugins）、Ollama 地端 LLM |
 | 色彩與影像 | colour-science、Calman、ColourSpace、DaVinci Resolve、Assimilate Live FX |
 
 ---
@@ -127,6 +127,7 @@ flowchart LR
 
 **讓 AI 能看懂 Live FX 調色專案：瀏覽專案、看畫面截圖、匯出 LUT。**
 
+- 動工前先規劃分期 Roadmap：第一期唯讀（瀏覽專案、看截圖、匯出 LUT），後續再加入節點參數控制。
 - 用 Python 開發的 MCP Server，透過 Live FX REST API 提供 12 個工具。
 - 安全設計：只允許連線到本機，而且預設唯讀；自動化測試會檢查除了輸出畫面和 LUT 以外沒有寫入動作。
 - 開發過程中找到 Live FX 9.9 的 access key 問題：只要設定 access key，所有 REST 請求都會被斷線。我把重現步驟整理成文件，也想好了替代做法。
