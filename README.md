@@ -20,7 +20,7 @@
 | 部署與維運 | Docker／Docker Compose、Linux（SSH、常用指令與基礎維護）、PostgreSQL（pgvector）、Cloudflare Tunnel／Access、CUPS／IPP、QNAP NAS |
 | 網路 | VLAN 分隔內部與訪客網路、QNAP 網管交換器、UniFi U7 Pro XG、QNAP QVPN 遠端存取 |
 | 程式語言 | Python、PowerShell、C/C++、SQL |
-| 開發流程 | Git／GitHub、GitHub Actions、pytest、技術文件與 SOP 撰寫 |
+| 開發流程 | Git／GitHub、技術文件與 SOP 撰寫 |
 | AI | MCP Server 開發（串接 REST API）、Claude（Skills、Plugins）、Ollama 地端 LLM |
 | 色彩與影像 | colour-science、Calman、ColourSpace、DaVinci Resolve、Assimilate Live FX |
 
